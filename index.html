@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Daily Task Manager</h1>
+    <p>Organize your tasks, one day at a time.</p>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="task-heading">
+      <h2 id="task-heading">My Tasks</h2>
+      <form id="task-form">
+        <label for="task-input">Add a new task</label>
+        <div class="input-row">
+          <input id="task-input" type="text" placeholder="e.g. Complete assignment" maxlength="120" required>
+          <button type="submit">Add Task</button>
+        </div>
+      </form>
+      <p id="task-count" role="status"></p>
+      <label for="filter">Show:</label>
+      <select id="filter">
+        <option value="all">All tasks</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+      <ul id="task-list"></ul>
+      <p id="empty-message">No tasks yet. Add one above!</p>
+    </section>
+  </main>
+  <footer>Daily Task Manager &middot; HTML, CSS &amp; JavaScript</footer>
+</body>
+</html>
